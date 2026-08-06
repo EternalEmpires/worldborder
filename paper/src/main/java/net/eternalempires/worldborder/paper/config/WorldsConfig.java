@@ -45,7 +45,7 @@ package net.eternalempires.worldborder.paper.config;
 import com.google.inject.Inject;
 import com.google.inject.Singleton;
 import lombok.Getter;
-import net.eternalempires.boilerplate.config.Config;
+import net.eternalempires.boilerplate.api.config.Config;
 import net.eternalempires.worldborder.api.worldborder.WorldBorder;
 import net.eternalempires.worldborder.common.WorldBorderImpl;
 import org.bukkit.plugin.Plugin;
